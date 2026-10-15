@@ -1,0 +1,15 @@
+DIVIDIPDF COGNOMI - PROVA PORTATILE
+=================================
+
+Questo ZIP contiene il progetto per creare un .exe Windows.
+NON contiene ancora l'eseguibile compilato.
+
+1) Crea un repository GitHub vuoto e privato per il test.
+2) Carica tutti i file, inclusa la cartella .github/workflows.
+3) GitHub > Actions > Compila EXE portatile Windows > Run workflow.
+4) Scarica il risultato (Artifacts) e apri DividiPDF-Cognomi.exe su un PC autorizzato.
+
+L'app NON installa Python sul PC del Comune e non richiede normalmente admin.
+Se Windows chiede autorizzazione o blocca l'avvio, contatta IT.
+La prima versione NON ha ancora autoaggiornamenti.
+NON caricare documenti reali o dati personali nel repository.
